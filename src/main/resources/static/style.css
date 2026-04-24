@@ -1,0 +1,48 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    /* Hapus display: flex dan justify-content agar tidak konflik dengan Bootstrap */
+    padding-top: 50px; 
+}
+
+/* Ganti .container ini agar tidak merusak Grid Bootstrap */
+.card { 
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    /* Jangan kasih width statis seperti 80px lagi */
+}
+
+.profile-img {
+width: 150px;       /* Tentukan lebar tetap */
+    height: 150px;      /* Tentukan tinggi tetap agar bulat sempurna */
+    object-fit: cover;  /* Sangat penting: agar gambar tidak gepeng di dalam lingkaran */
+    border: 5px solid white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1)
+}
+
+/* CSS untuk tabel agar rapi */
+table {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+/* CSS Dark Mode (Jika kamu pakai tombol ganti warna) */
+.dark-mode {
+    background-color: #2c3e50 !important;
+    color: white;
+}
+
+.dark-mode .card {
+    background-color: #34495e;
+    color: white;
+}
